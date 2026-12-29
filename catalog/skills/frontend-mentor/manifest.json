@@ -1,0 +1,9 @@
+{
+  "name": "Frontend Mentor",
+  "slug": "frontend-mentor",
+  "type": "skill",
+  "version": "1.0.0",
+  "description": "Review UI structure, accessibility, and responsive behavior.",
+  "category": "Development",
+  "compatibility": [{ "client": "MCP-compatible clients", "status": "experimental" }]
+}

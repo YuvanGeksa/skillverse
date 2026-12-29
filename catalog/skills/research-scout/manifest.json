@@ -1,0 +1,9 @@
+{
+  "name": "Research Scout",
+  "slug": "research-scout",
+  "type": "skill",
+  "version": "1.0.0",
+  "description": "Organize research questions, evidence, and open uncertainties.",
+  "category": "Research",
+  "compatibility": [{ "client": "MCP-compatible clients", "status": "experimental" }]
+}

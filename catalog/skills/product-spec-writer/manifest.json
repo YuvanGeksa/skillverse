@@ -1,0 +1,9 @@
+{
+  "name": "Product Spec Writer",
+  "slug": "product-spec-writer",
+  "type": "skill",
+  "version": "1.0.0",
+  "description": "Turn rough product ideas into clear, structured requirements.",
+  "category": "Productivity",
+  "compatibility": [{ "client": "MCP-compatible clients", "status": "experimental", "notes": "Not yet verified against a named client/version." }]
+}

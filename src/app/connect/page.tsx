@@ -1,0 +1,12 @@
+import Link from "next/link";
+import { ArrowRight, CheckCircle2, Clipboard, Command, ShieldCheck, Terminal } from "lucide-react";
+
+export default function ConnectPage() {
+  const endpoint = `${process.env.NEXT_PUBLIC_APP_URL || "https://YOUR-SKILLVERSE-DOMAIN"}/api/mcp`;
+  return <section className="page-wrap connect-page"><div className="page-intro"><span className="eyebrow">MCP Connect Center</span><h1>One endpoint.<br/><span>Your chosen capabilities.</span></h1><p>Connect an MCP-compatible AI client to SkillVerse. The gateway exposes public catalog discovery first; private tools stay unavailable until secure user authorization is implemented.</p></div>
+    <div className="endpoint-card"><div><span className="endpoint-label"><span className="live-dot"/>SkillVerse MCP endpoint</span><code>{endpoint}</code></div><span className="status-pill status-experimental">Experimental</span></div>
+    <div className="connect-grid"><article className="connect-info-card"><span className="connect-info-icon"><Command size={20}/></span><h2>How it works</h2><ol><li><b>One shared endpoint</b><span>Use the same SkillVerse URL for your connection.</span></li><li><b>Discover the catalog</b><span>Search public Skills and Plugins through MCP tools.</span></li><li><b>Review permissions</b><span>Private capabilities require a verified user identity and explicit approval.</span></li></ol></article><article className="connect-info-card"><span className="connect-info-icon"><ShieldCheck size={20}/></span><h2>Available tools</h2><div className="tool-list"><div><code>search_skills</code><span>Public catalog search</span><CheckCircle2 size={16}/></div><div><code>search_plugins</code><span>Public catalog search</span><CheckCircle2 size={16}/></div><div><code>get_item_details</code><span>Read a published item</span><CheckCircle2 size={16}/></div><div><code>list_categories</code><span>Browse catalog categories</span><CheckCircle2 size={16}/></div></div></article></div>
+    <div className="setup-note"><Terminal size={19}/><div><strong>Client setup</strong><p>Add the endpoint above in an MCP client that supports remote Streamable HTTP. No client is labeled Verified yet; test your target client and version before relying on it.</p></div></div>
+    <div className="connect-bottom"><span>Need the basics first?</span><Link href="/skills">Explore the marketplace <ArrowRight size={15}/></Link></div>
+  </section>;
+}

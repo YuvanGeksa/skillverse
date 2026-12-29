@@ -1,0 +1,11 @@
+{
+  "name": "GitHub Toolkit",
+  "slug": "github-toolkit",
+  "type": "plugin",
+  "version": "0.1.0",
+  "description": "Repository, issue, and pull-request workflows in one place.",
+  "category": "Developer Tools",
+  "compatibility": [{ "client": "MCP-compatible clients", "status": "experimental" }],
+  "integration_status": "coming_soon",
+  "permissions": ["Repository read access", "Write access only when explicitly enabled"]
+}

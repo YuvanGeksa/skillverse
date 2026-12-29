@@ -1,0 +1,11 @@
+{
+  "name": "Notion Workspace",
+  "slug": "notion-workspace",
+  "type": "plugin",
+  "version": "0.1.0",
+  "description": "A future connector for notes, pages, and knowledge bases.",
+  "category": "Productivity",
+  "compatibility": [{ "client": "MCP-compatible clients", "status": "experimental" }],
+  "integration_status": "coming_soon",
+  "permissions": ["Workspace access will be requested during setup"]
+}
